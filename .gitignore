@@ -1,0 +1,7 @@
+node_modules/
+storage-state.json
+output/
+dist/
+*.pdf
+.DS_Store
+bun.lock
